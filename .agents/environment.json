@@ -1,0 +1,3 @@
+{
+  "install": "if [ -s \"${NVM_DIR:-/opt/nvm}/nvm.sh\" ]; then . \"${NVM_DIR:-/opt/nvm}/nvm.sh\"; nvm install 20 >/dev/null; nvm use 20 >/dev/null; fi; npm ci"
+}
